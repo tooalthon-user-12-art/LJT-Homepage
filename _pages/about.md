@@ -9,7 +9,7 @@ redirect_from:
 
 # Junteng Liu
 
-First-year PhD candidate at the [HKUST NLP Group](https://github.com/academicpages/academicpages.github.io), Hong Kong University of Science and Technology, advised by [Professor Junxian He](https://github.com/academicpages/academicpages.github.io). My research focuses on natural language processing and machine learning, with interests in **LLM Reasoning and Reinforcement Learning**, **Hallucination in Vision-Language Models (VLM)**, and **LLM Truthfulness and Interpretability**.
+First-year PhD candidate at the HKUST NLP Group, Hong Kong University of Science and Technology, advised by Professor Junxian He. My research focuses on natural language processing and machine learning, with interests in **LLM Reasoning and Reinforcement Learning**, **Hallucination in Vision-Language Models (VLM)**, and **LLM Truthfulness and Interpretability**.
 
 ## Education
 
