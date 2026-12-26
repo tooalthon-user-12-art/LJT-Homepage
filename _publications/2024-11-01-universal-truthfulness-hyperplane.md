@@ -3,7 +3,6 @@ title: "On the Universal Truthfulness Hyperplane Inside LLMs"
 collection: publications
 category: conferences
 permalink: /publication/universal-truthfulness-hyperplane
- date: 2024-11-01
 excerpt: 'On the Universal Truthfulness Hyperplane Inside LLMs. In Proceedings of EMNLP 2024. First author. GitHub code repository: Universal_Truthfulness_Hyperplane.'
 date: 2024-11-01
 venue: 'EMNLP 2024'
